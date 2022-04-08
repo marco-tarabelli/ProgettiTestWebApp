@@ -14,7 +14,7 @@ const app = express() //istanzio classe express
 const port = 3000  //porta del nostro socket
 
 app.get('/', (req, res) => {  //request,response  ossia richiesta e risposta http(accedo dentro al protocollo htpp)
-  res.send('bella fikaa')
+  res.send('bella fghns')
 })
 
 app.listen(port, () => {  //fa while true, si mette in ascolto di qualcuno che fa chiamate http a questa porta(port)
